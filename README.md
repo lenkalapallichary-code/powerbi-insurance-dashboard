@@ -1,6 +1,6 @@
 ![Overview](1_Overview.png)
 
-INSURANCE SALES & PERSISTENCY DASHBOARD (Power BI)
+# INSURANCE SALES & PERSISTENCY DASHBOARD (Power BI)
 
 Practice project on dummy data (5,000 policies, 2024-Oct 2025)
 
@@ -36,7 +36,6 @@ targets and keeping customers (renewal persistency)?
 - Track agents on persistency as well as sales.
 
 ## FILES
-
-# Insurance_Sales_Persistency_Dashboard.pbix
+- Insurance_Sales_Persistency_Dashboard.pbix
 - Insurance_Project1_Data.zip
 - Screenshots: 1_Overview.png, 2_Persistency.png, 3_Agents.png
