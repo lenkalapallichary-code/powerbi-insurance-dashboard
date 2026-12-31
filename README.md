@@ -39,3 +39,22 @@ targets and keeping customers (renewal persistency)?
 - Insurance_Sales_Persistency_Dashboard.pbix
 - Insurance_Project1_Data.zip
 - Screenshots: 1_Overview.png, 2_Persistency.png, 3_Agents.png
+
+
+---
+
+# PROJECT 2: TPA CLAIMS ANALYTICS DASHBOARD (SQL Server + Power BI)
+
+![TPA Dashboard](TPA_Claims_Dashboard.png)
+
+Practice project on dummy health-insurance (TPA) claims data, built for learning (6,000 claims, 2,500 members, 40 hospitals). Not real company data.
+
+## What I built
+- SQL Server (T-SQL): joins, CASE, TAT calculation, subqueries, CTEs, window functions (ROW_NUMBER, RANK, LAG, running total)
+- Power Query: removed duplicate claims, handled nulls, added a TAT_Days column
+- Star schema: Claims fact table with Members, Hospitals and Calendar dimension tables
+- DAX: CALCULATE, SUMX, DIVIDE, time intelligence (YTD, previous month, MoM %)
+- KPIs: Approval %, Rejection %, Average TAT, SLA % (claims closed within 10 days), Open Claims
+- Validated the Power BI numbers against SQL query results
+
+File: TPA_Claims_Dashboard.pbix
